@@ -1,6 +1,6 @@
 # Multi-channel E-commerce Inventory & Sales Pipeline
 
-A Python data pipeline based on a real small-business e-commerce workflow based on a real small-business workflow that combined **Shopify** and **WeChat Mini Program** data for order processing, product matching, inventory updates, sales reporting, and replenishment planning.
+A Python data pipeline based on a real small-business e-commerce workflow that combined **Shopify** and **WeChat Mini Program** data for order processing, product matching, inventory updates, sales reporting, and replenishment planning.
 
 > This public version contains **synthetic data only**. It does not include live credentials, customer records, real order data, private product mappings, or internal server details.
 
