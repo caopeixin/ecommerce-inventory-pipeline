@@ -1,0 +1,8 @@
+product_id,product_key,sku,platform,inventory_qty,listing_status
+mini:702,Airflow Cot Mattress,MATT-120,mini_program,9,active
+shopify:5021,Aster Footmuff - Black,AST-FOOT-BLK,shopify,12,active
+shopify:5011,Aster Pushchair - Black,AST-PUSH-BLK,shopify,8,active
+mini:701,Aster Pushchair - Sage,AST-PUSH-SAGE,mini_program,5,active
+shopify:5012,Aster Pushchair - Sage,AST-PUSH-SAGE,shopify,5,active
+shopify:5041,Aster Rain Cover,AST-RAIN,shopify,15,active
+shopify:5031,Silicone Feeding Bundle,FEED-BUNDLE,shopify,20,active

@@ -1,0 +1,2 @@
+order_line_key,order_id,date,platform,order_total,fulfillment_status,product_key,quantity,unit_price,shipping_name,shipping_country,shipping_region,shipping_city,shipping_street,shipping_postcode,inventory_updated,product_id
+shopify:S-1005:0,S-1005,2026-06-25 12:00:00+01:00,shopify,19.99,fulfilled,Legacy Product - Sample,1,19.99,Sample Customer,United Kingdom,Berkshire,Reading,Example Square,RG1 8HH,False,

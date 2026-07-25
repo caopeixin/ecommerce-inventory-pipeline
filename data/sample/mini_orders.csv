@@ -1,0 +1,4 @@
+id,order_status,order_price,add_time,consignee,address,postcode,country_id,region_id,city_id
+2001,300,699.00,2026-05-08T12:00:00+08:00,Sample Customer,Example Lane,RG1 5EE,1,10,100
+2002,400,119.00,2026-06-10T18:30:00+08:00,Sample Customer,Example Way,RG2 6FF,1,10,100
+2003,101,29.99,2026-06-12T09:00:00+08:00,Sample Customer,Example Park,RG12 7GG,1,10,101

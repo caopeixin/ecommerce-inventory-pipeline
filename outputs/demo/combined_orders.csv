@@ -1,0 +1,7 @@
+order_line_key,order_id,date,platform,order_total,fulfillment_status,product_key,quantity,unit_price,shipping_name,shipping_country,shipping_region,shipping_city,shipping_street,shipping_postcode,inventory_updated,product_id
+shopify:S-1001:0,S-1001,2026-05-02 10:15:00+01:00,shopify,699.0,fulfilled,Aster Pushchair - Black,1,699.0,Sample Customer,United Kingdom,Berkshire,Reading,Example Street,RG1 1AA,True,shopify:5011
+mini:2001:0,2001,2026-05-08 05:00:00+01:00,mini_program,699.0,300,Aster Pushchair - Sage,1,699.0,Sample Customer,United Kingdom,Berkshire,Reading,Example Lane,RG1 5EE,True,mini:701
+shopify:S-1002:0,S-1002,2026-05-15 15:30:00+01:00,shopify,89.0,unfulfilled,Aster Footmuff - Black,1,89.0,Sample Customer,United Kingdom,Berkshire,Reading,Example Road,RG2 2BB,True,shopify:5021
+shopify:S-1003:0,S-1003,2026-06-04 11:00:00+01:00,shopify,59.98,fulfilled,Silicone Feeding Bundle,2,29.99,Sample Customer,United Kingdom,Berkshire,Bracknell,Example Avenue,RG12 3CC,True,shopify:5031
+mini:2002:0,2002,2026-06-10 11:30:00+01:00,mini_program,119.0,400,Airflow Cot Mattress,1,119.0,Sample Customer,United Kingdom,Berkshire,Reading,Example Way,RG2 6FF,True,mini:702
+shopify:S-1005:0,S-1005,2026-06-25 12:00:00+01:00,shopify,19.99,fulfilled,Legacy Product - Sample,1,19.99,Sample Customer,United Kingdom,Berkshire,Reading,Example Square,RG1 8HH,False,

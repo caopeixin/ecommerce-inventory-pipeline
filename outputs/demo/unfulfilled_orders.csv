@@ -1,0 +1,3 @@
+platform,order_id,shipping_name,shipping_street,shipping_city,shipping_postcode
+mini_program,2001,Sample Customer,Example Lane,Reading,RG1 5EE
+shopify,S-1002,Sample Customer,Example Road,Reading,RG2 2BB

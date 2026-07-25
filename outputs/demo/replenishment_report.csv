@@ -1,0 +1,8 @@
+component_id,component_name,stock_qty,unit_cost,updated_at,units_used,average_daily_sales,estimated_days_cover,inventory_value,stock_status
+COMP-PUSHCHAIR-SAGE,Aster Pushchair Sage,4,420.0,2026-07-24T15:10:00.307173+00:00,1.0,0.011111111111111112,360.0,1680.0,Slow / no recent sales
+COMP-PUSHCHAIR-BLK,Aster Pushchair Black,7,420.0,2026-07-24T15:10:00.307173+00:00,1.0,0.011111111111111112,630.0,2940.0,Slow / no recent sales
+COMP-MATTRESS-120,Airflow Cot Mattress,8,72.0,2026-07-24T15:10:00.307173+00:00,1.0,0.011111111111111112,720.0,576.0,Slow / no recent sales
+COMP-FOOTMUFF-BLK,Aster Footmuff Black,11,49.0,2026-07-24T15:10:00.307173+00:00,1.0,0.011111111111111112,990.0,539.0,Slow / no recent sales
+COMP-BOWL,Silicone Bowl,28,8.0,2026-07-24T15:10:00.307173+00:00,2.0,0.022222222222222223,1260.0,224.0,Slow / no recent sales
+COMP-SPOON,Silicone Spoon,28,3.5,2026-07-24T15:10:00.307173+00:00,2.0,0.022222222222222223,1260.0,98.0,Slow / no recent sales
+COMP-RAIN-COVER,Aster Rain Cover,15,18.0,2026-07-24T15:10:00.307173+00:00,0.0,0.0,9999.0,270.0,Slow / no recent sales

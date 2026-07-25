@@ -1,0 +1,6 @@
+order_id,paid_at,total,refunded_amount,fulfillment_status,lineitem_name,lineitem_quantity,lineitem_price,financial_status,lineitem_fulfillment_status,shipping_name,shipping_country,shipping_region,shipping_city,shipping_street,shipping_postcode
+S-1001,2026-05-02T09:15:00Z,699.00,0,fulfilled,Starter Pushchair - Black,1,699.00,paid,fulfilled,Sample Customer,United Kingdom,Berkshire,Reading,Example Street,RG1 1AA
+S-1002,2026-05-15T14:30:00Z,89.00,0,unfulfilled,Aster Footmuff - Black,1,89.00,paid,pending,Sample Customer,United Kingdom,Berkshire,Reading,Example Road,RG2 2BB
+S-1003,2026-06-04T10:00:00Z,59.98,0,fulfilled,Feeding Bundle (Old Name),2,29.99,paid,fulfilled,Sample Customer,United Kingdom,Berkshire,Bracknell,Example Avenue,RG12 3CC
+S-1004,2026-06-20T16:45:00Z,34.99,34.99,unfulfilled,Aster Rain Cover,1,34.99,refunded,pending,Sample Customer,United Kingdom,Berkshire,Reading,Example Close,RG4 4DD
+S-1005,2026-06-25T11:00:00Z,19.99,0,fulfilled,Legacy Product - Sample,1,19.99,paid,fulfilled,Sample Customer,United Kingdom,Berkshire,Reading,Example Square,RG1 8HH
